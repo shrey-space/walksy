@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -34,3 +35,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+=======
+# walksy
+WALKSY is a modern shoe e-commerce prototype built with Next.js, React, and Tailwind CSS. Created for learning and experimentation, it showcases product catalogs, featured collections, and responsive design while exploring real-world e-commerce workflows and modern frontend development practices.
+>>>>>>> 92aad15166dd6bc7c74057b4bc70b8c27d9bd435
